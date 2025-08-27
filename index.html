@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login — Stunning UI</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <section class="showcase">
+      <div class="logo-wrap">
+        <div class="logo-mark">LP</div>
+        <div class="brand">
+          <h1>Login Project</h1>
+          <p>Fast • Secure • Beautiful</p>
+        </div>
+      </div>
+
+      <div class="hero">
+        <h2 class="hero-title">Welcome back</h2>
+        <p class="hero-lead">Kirish yoki ro‘yxatdan o‘t — dizayn shunday chiroyli bo‘lsinki, hamma hayron qoladi.</p>
+
+        <ul class="features">
+          <li>Realtime feedback</li>
+          <li>Secure hashing</li>
+          <li>Responsive & fast</li>
+        </ul>
+      </div>
+
+      <div class="decor">
+        <span class="blob b1"></span>
+        <span class="blob b2"></span>
+        <span class="blob b3"></span>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <div class="panel-inner">
+        <div class="tabs">
+          <button id="tab-login" class="tab active">Kirish</button>
+          <button id="tab-register" class="tab">Ro‘yxatdan oʻtish</button>
+        </div>
+
+        <form id="form" class="form" onsubmit="return false;">
+          <div class="field">
+            <label class="label">Foydalanuvchi nomi</label>
+            <div class="input">
+              <svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 12a5 5 0 100-10 5 5 0 000 10zm0 2c-5 0-9 2.5-9 5v1h18v-1c0-2.5-4-5-9-5z"/></svg>
+              <input id="inp-username" type="text" placeholder="username" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label">Parol</label>
+            <div class="input">
+              <svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 17a2 2 0 100-4 2 2 0 000 4zm6-7h-1V7a5 5 0 10-10 0v3H6a2 2 0 00-2 2v6a2 2 0 002 2h12a2 2 0 002-2v-6a2 2 0 00-2-2zM9 7a3 3 0 116 0v3H9V7z"/></svg>
+              <input id="inp-password" type="password" placeholder="password" />
+            </div>
+          </div>
+
+          <div class="row">
+            <button id="action-btn" class="btn-primary">Kirish</button>
+            <button id="alt-btn" class="btn-ghost">Forgot?</button>
+          </div>
+
+          <div id="msg" class="message"></div>
+        </form>
+
+        <div class="meta">
+          <small>Yoki ijtimoiy tarmoqlar bilan kirish (demo)</small>
+          <div class="socials">
+            <button class="social s1">G</button>
+            <button class="social s2">f</button>
+            <button class="social s3">in</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
